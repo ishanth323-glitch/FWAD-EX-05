@@ -28,6 +28,7 @@ Step 7:
 Publish the website in Localhost.
 
 PROGRAM:
+
 Index.html
 ```
 {% extends 'restaurent/base.html' %}
